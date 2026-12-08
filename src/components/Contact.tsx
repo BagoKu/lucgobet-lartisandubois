@@ -103,7 +103,7 @@ const Contact = () => {
               mb: 2,
             }}
           >
-            Contactez-nous
+            Contactez-moi
           </Typography>
           <Typography
             variant="body1"
@@ -114,8 +114,8 @@ const Contact = () => {
               mx: 'auto',
             }}
           >
-            Vous avez un projet de menuiserie en tête ? Une question sur nos services ?
-            Retrouvez ci-dessous toutes les informations pour nous joindre.
+            Vous avez un projet de menuiserie en tête ? Une question sur mes services ?
+            Retrouvez ci-dessous toutes les informations pour me joindre.
           </Typography>
         </Box>
 
